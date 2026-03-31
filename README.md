@@ -2,7 +2,7 @@
 
 A fullscreen live captioning app for Raspberry Pi with a touchscreen. Listens through a USB mic, transcribes speech in real time using the Google Gemini API, and displays rolling captions on screen.
 
-Built for accessibility — designed to sit on a table at events, meetings, or anywhere someone needs live captions.
+Built for accessibility — designed for a hard of hearing person to be able to have better spoken word conversations with another individual or small group.
 
 ---
 
